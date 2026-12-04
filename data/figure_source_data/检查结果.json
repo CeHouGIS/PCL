@@ -1,0 +1,215 @@
+[
+  {
+    "file": "ci_vs_cultural_distance_nature.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 4693,
+      "b": 4693,
+      "c": 4693,
+      "原统计结果": 85
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "ci_vs_cultural_distance_nature_k1000.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 4693
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "morphology_similarity_vs_ci.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 8385,
+      "b": 8385,
+      "c": 8385,
+      "分组统计": 15,
+      "检验结果": 12
+    },
+    "readback": "pass"
+  },
+  {
+    "geographic_distance_max_abs_difference_km": 4.729372449219227e-11
+  },
+  {
+    "file": "ci_vs_geographic_distance_nature.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 8385,
+      "a_箱线统计": 7,
+      "检验结果": 3
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "global_ci_activation_map.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 130,
+      "各K城市均值": 390
+    },
+    "readback": "pass"
+  },
+  {
+    "k": "200",
+    "group": "direct_tie",
+    "n_positive": 1848,
+    "means_match_original": true
+  },
+  {
+    "k": "500",
+    "group": "direct_tie",
+    "n_positive": 1848,
+    "means_match_original": true
+  },
+  {
+    "k": "1000",
+    "group": "direct_tie",
+    "n_positive": 1848,
+    "means_match_original": true
+  },
+  {
+    "k": "200",
+    "group": "shared_regime",
+    "n_positive": 1880,
+    "means_match_original": true
+  },
+  {
+    "k": "500",
+    "group": "shared_regime",
+    "n_positive": 1880,
+    "means_match_original": true
+  },
+  {
+    "k": "1000",
+    "group": "shared_regime",
+    "n_positive": 1880,
+    "means_match_original": true
+  },
+  {
+    "file": "direct_tie_vs_ci.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 8385,
+      "b": 8385,
+      "c": 8385,
+      "a_箱线统计": 2,
+      "b_箱线统计": 2,
+      "c_箱线统计": 2,
+      "检验结果": 3
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "shared_regime_vs_ci.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 8385,
+      "b": 8385,
+      "c": 8385,
+      "a_箱线统计": 2,
+      "b_箱线统计": 2,
+      "c_箱线统计": 2,
+      "检验结果": 3
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "dyadic_dependence_diagnostics_k1000.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 8385,
+      "a_箱线统计": 7,
+      "b": 8385,
+      "b_箱线统计": 2,
+      "c": 3,
+      "d": 2,
+      "诊断统计": 3
+    },
+    "readback": "pass"
+  },
+  {
+    "category": "C1",
+    "n": 1814,
+    "mean_median_quartiles_match": true
+  },
+  {
+    "category": "C2",
+    "n": 13,
+    "mean_median_quartiles_match": true
+  },
+  {
+    "category": "C3",
+    "n": 23,
+    "mean_median_quartiles_match": true
+  },
+  {
+    "category": "C4",
+    "n": 1809,
+    "mean_median_quartiles_match": true
+  },
+  {
+    "category": "C5",
+    "n": 43,
+    "mean_median_quartiles_match": true
+  },
+  {
+    "file": "five_interaction_types_vs_ci.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 3702,
+      "a_箱线统计": 5,
+      "原分组统计": 5
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "combined_validation_k1000.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 8385,
+      "a_箱线统计": 2,
+      "b": 8385,
+      "b_箱线统计": 5,
+      "a_检验结果": 1,
+      "b_检验结果": 4
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "combined_cultural_direct_morphology_k1000.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 4693,
+      "b": 8385,
+      "b_箱线统计": 2,
+      "c": 8385,
+      "c_箱线统计": 5
+    },
+    "readback": "pass"
+  },
+  {
+    "file": "combined_external_validation_k1000.xlsx",
+    "sheets": {
+      "说明": 6,
+      "a": 4693,
+      "b": 8385,
+      "c": 8385,
+      "d": 8385
+    },
+    "readback": "pass"
+  },
+  {
+    "cultural_k1000_spearman_rho": -0.4433247195366277,
+    "country_permutation_p_two_sided": 0.0001
+  },
+  {
+    "file": "00_图与数据索引.xlsx",
+    "sheets": {
+      "图表索引": 12
+    },
+    "readback": "pass"
+  }
+]

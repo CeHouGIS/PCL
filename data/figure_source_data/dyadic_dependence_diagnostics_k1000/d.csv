@@ -1,0 +1,3 @@
+﻿k,historical_model,predictor,standardized_beta,unstandardized_coefficient,permutation_p_one_sided,expected_direction,model_r_squared,n_city_pairs,n_permutations,method
+1000,direct_tie,historical_connection,0.03392003725172854,0.00461038020503169,0.173,positive,0.13131734490568514,8385,9999,multiple linear regression with simultaneous row-column city-label permutation inference
+1000,shared_regime,historical_connection,0.06912666356355746,0.009338210686172951,0.0122,positive,0.1347367765109294,8385,9999,multiple linear regression with simultaneous row-column city-label permutation inference

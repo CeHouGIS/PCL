@@ -1,0 +1,7 @@
+﻿项目,说明
+原图,dyadic_dependence_diagnostics_k1000
+内容,城市对依赖性诊断
+状态,绘图明细完整
+来源脚本,code/dyadic_dependence_validation/plot_dyadic_dependence_validation.py
+说明,a地理距离；b同国/跨国（历史工作簿国家名，182同国对）；c城市固定效应R²；d控制变量后的历史联系系数。a/b为观测明细，c/d为绘图柱高及已保存检验结果。same_country_iso仅作为差异审计辅助列。
+数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。

@@ -1,0 +1,13 @@
+﻿figure,title,status,workbook,note
+ci_vs_cultural_distance_nature,文化距离与 CI（三个 K）,绘图明细完整,ci_vs_cultural_distance_nature/ci_vs_cultural_distance_nature.xlsx,a=K200，b=K500，c=K1000。严格沿用跨国城市对与缺失值筛选；cultdist 为横轴，ci_symmetric 为纵轴。含范围外样本，绘图时沿用脚本坐标范围。
+ci_vs_cultural_distance_nature_k1000,文化距离与 CI（K1000）,绘图明细完整,ci_vs_cultural_distance_nature_k1000/ci_vs_cultural_distance_nature_k1000.xlsx,与三 K 图的 c 表使用同一批绘图样本。双侧 Spearman 国家标签置换 P 值已按原函数重算，见顶层文化检验结果.csv。
+morphology_similarity_vs_ci,形态相似性与 CI（三个 K）,绘图明细完整,morphology_similarity_vs_ci/morphology_similarity_vs_ci.xlsx,a=K200，b=K500，c=K1000；primary_similarity_quintile 为原始五分位组，ci_symmetric 为纵轴。保留全部 MoCo 相似度字段，未重新分组。箱须为5/95百分位规则。
+ci_vs_geographic_distance_nature,地理距离分组与 CI（K1000）,绘图明细完整,ci_vs_geographic_distance_nature/ci_vs_geographic_distance_nature.xlsx,按原脚本从城市经纬度以半径6371.0088km计算大圆距离，分为7组；不是文化分析中的 CEPII 国家距离。箱须取5/95百分位以内最外侧观测值。
+global_ci_activation_map,全球城市 CI 地图,绘图明细完整,global_ci_activation_map/global_ci_activation_map.xlsx,a 为原图的130个城市点及经纬度，mean_ci_activation 为跨三个 K 的平均对称 CI；已从城市对数据复核。底图边界文件未包含。
+direct_tie_vs_ci,直接历史联系与 CI,绘图明细完整,direct_tie_vs_ci/direct_tie_vs_ci.xlsx,a=K200，b=K500，c=K1000；direct_tie为原图0/1分组，ci_symmetric为纵轴。城市对样本数和两组均值与原保存结果核对通过。
+shared_regime_vs_ci,共同历史政权与 CI,绘图明细完整,shared_regime_vs_ci/shared_regime_vs_ci.xlsx,a=K200，b=K500，c=K1000；shared_regime为原图0/1分组，ci_symmetric为纵轴。城市对样本数和两组均值与原保存结果核对通过。
+dyadic_dependence_diagnostics_k1000,城市对依赖性诊断,绘图明细完整,dyadic_dependence_diagnostics_k1000/dyadic_dependence_diagnostics_k1000.xlsx,a地理距离；b同国/跨国（历史工作簿国家名，182同国对）；c城市固定效应R²；d控制变量后的历史联系系数。a/b为观测明细，c/d为绘图柱高及已保存检验结果。same_country_iso仅作为差异审计辅助列。
+five_interaction_types_vs_ci,五类历史互动与 CI,绘图明细完整,five_interaction_types_vs_ci/five_interaction_types_vs_ci.xlsx,K1000；按照原build_five_type_layers.py从源证据重建；一对城市可出现在多个类别。保留证据、城市对和CI；五组样本数、均值、中位数、四分位数全部与旧结果匹配。
+combined_validation_k1000,两分图组合（K1000）,绘图明细完整,combined_validation_k1000/combined_validation_k1000.xlsx,a=直接历史联系（direct_tie分组），b=形态相似性（primary_similarity_quintile分组）。
+combined_cultural_direct_morphology_k1000,三分图组合（K1000）,绘图明细完整,combined_cultural_direct_morphology_k1000/combined_cultural_direct_morphology_k1000.xlsx,a=文化距离，b=直接历史联系，c=形态相似性。全部面板明细完整；双侧文化置换检验见文化检验结果.csv。
+combined_external_validation_k1000,四分图组合（脚本定义，原成图未跟踪）,绘图明细完整,combined_external_validation_k1000/combined_external_validation_k1000.xlsx,a文化距离，b直接历史联系，c共同历史政权，d形态相似性。此四分图由现有脚本定义，当前Git未跟踪对应原图；不冒充已找回成图。

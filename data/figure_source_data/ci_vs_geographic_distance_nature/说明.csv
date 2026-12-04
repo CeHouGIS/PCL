@@ -1,0 +1,7 @@
+﻿项目,说明
+原图,ci_vs_geographic_distance_nature
+内容,地理距离分组与 CI（K1000）
+状态,绘图明细完整
+来源脚本,code/geographic_baseline_validation/plot_geographic_baseline.py
+说明,按原脚本从城市经纬度以半径6371.0088km计算大圆距离，分为7组；不是文化分析中的 CEPII 国家距离。箱须取5/95百分位以内最外侧观测值。
+数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。
