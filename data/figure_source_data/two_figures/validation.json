@@ -1,0 +1,14 @@
+{
+  "panel_rows": {
+    "Figure_1_Three_panel_validation": {
+      "b": 8385,
+      "c": 8385,
+      "a": 4693
+    },
+    "Figure_2_Geographic_distance": {
+      "a": 8385
+    }
+  },
+  "three_panel_cultural_filter_matches_source": true,
+  "panel_csv_byte_matches_source_package": true
+}

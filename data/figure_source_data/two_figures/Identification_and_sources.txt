@@ -1,0 +1,5 @@
+The two figures are identified by their original filenames and plotting scripts:
+1. combined_cultural_direct_morphology_k1000: three panels (cultural distance, historical direct ties, morphology similarity), introduced in Git commit ba665bb5e70321a666d48dad874b314fa9493d0d.
+2. ci_vs_geographic_distance_nature: one geographic-distance panel, developed in commits fe27972, ab7c40e and 6e9fc34.
+The previous two-figure archive mistakenly selected the standalone cultural-distance figure and the two-panel validation figure. This corrected archive replaces it.
+Source package: data/figure_source_data (this repository); the standalone local export was created from the same files
