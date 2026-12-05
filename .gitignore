@@ -15,3 +15,6 @@ direct_tie_layer_validation/output/direct_tie_permutation_nulls.npz
 cultural_validation/output/additional*
 cultural_validation/output/ADDITIONAL*
 cultural_validation/output/permutation_null_k*.npy
+
+# Explicitly published figure-source input workbook.
+!data/figure_source_data/input_workbooks/historical_city_connection_layers_138x138.xlsx

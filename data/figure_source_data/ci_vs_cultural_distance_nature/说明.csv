@@ -1,0 +1,7 @@
+﻿项目,说明
+原图,ci_vs_cultural_distance_nature
+内容,文化距离与 CI（三个 K）
+状态,绘图明细完整
+来源脚本,code/cultural_validation/plot_nature_style.py
+说明,a=K200，b=K500，c=K1000。严格沿用跨国城市对与缺失值筛选；cultdist 为横轴，ci_symmetric 为纵轴。含范围外样本，绘图时沿用脚本坐标范围。
+数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。

@@ -29,8 +29,12 @@ External source files are not redistributed in this repository. Download them fr
 
 ## Historical connection validation
 
-Aggregate results and code for the shared historical-regime layer are available in [`shared_regime_validation/`](shared_regime_validation/README.md). Raw historical workbooks are not redistributed.
+Aggregate results and code for the shared historical-regime layer are available in [`shared_regime_validation/`](shared_regime_validation/README.md). The restored historical input workbook and figure-level source tables are now provided in [`data/figure_source_data/`](data/figure_source_data/README.md).
 
-Aggregate results, reproducible code, and a publication figure for the combined direct-tie layer are available in [`direct_tie_layer_validation/`](direct_tie_layer_validation/README.md). The raw historical workbook and pair-level reconstruction files are not redistributed.
+Aggregate results, reproducible code, and a publication figure for the combined direct-tie layer are available in [`direct_tie_layer_validation/`](direct_tie_layer_validation/README.md). The corresponding historical workbook and reconstructed pair-level figure data are included in the source-data package linked above.
 
 The geographic-distance baseline, including Spearman correlations and single-predictor QAP regression across all city pairs, is available in [`geographic_baseline_validation/`](geographic_baseline_validation/README.md).
+
+## Figure source data
+
+[Download and inspect the organized figure data](data/figure_source_data/README.md): per-panel Excel/CSV tables for 11 saved figures plus the script-defined four-panel figure, historical input workbooks, original figure previews, reproducible preparation code, and validation records. Start with the [figure index](data/figure_source_data/00_图与数据索引.xlsx).
