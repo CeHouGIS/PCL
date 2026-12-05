@@ -49,10 +49,10 @@ def workbook(path,sheets):
      assert actual==expected,(path,name,n);n+=1;r.clear()
    assert n==len(rows)
  checks.append({'file':path.name,'sheets':{n:len(r)-1 for n,r in sheets.items()},'readback':'pass'})
-def export(stem,title,sheets,note,script,status='绘图明细完整'):
+def export(stem,title,sheets,note,script,status='Complete plotting data'):
  folder=O/stem;folder.mkdir(exist_ok=True)
- about=[['项目','说明'],['原图',stem],['内容',title],['状态',status],['来源脚本',script],['说明',note],['数据来源','GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。']]
- sheets={'说明':about,**sheets}
+ about=[['Item','Notes'],['Figure',stem],['Content',title],['Status',status],['Source script',script],['Notes',note],['Data source','Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.']]
+ sheets={'Notes':about,**sheets}
  workbook(folder/(stem+'.xlsx'),sheets)
  for name,rows in sheets.items():
   with open(folder/(name+'.csv'),'w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows(rows)
@@ -69,14 +69,14 @@ def flatten(x,prefix=''):
   for k,v in x.items():out+=flatten(v,prefix+'.'+k if prefix else k)
  else:out.append([prefix,json.dumps(x,ensure_ascii=False)])
  return out
-export('ci_vs_cultural_distance_nature','文化距离与 CI（三个 K）',{**{p:table(cult[k]) for p,k in zip('abc',cult)},'原统计结果':[['key','value']]+flatten(validation)},'a=K200，b=K500，c=K1000。严格沿用跨国城市对与缺失值筛选；cultdist 为横轴，ci_symmetric 为纵轴。含范围外样本，绘图时沿用脚本坐标范围。','code/cultural_validation/plot_nature_style.py')
-export('ci_vs_cultural_distance_nature_k1000','文化距离与 CI（K1000）',{'a':table(cult['1000'])},'与三 K 图的 c 表使用同一批绘图样本。双侧 Spearman 国家标签置换 P 值已按原函数重算，见顶层文化检验结果.csv。','code/k1000_validation_figures/plot_k1000_validation.py')
+export('ci_vs_cultural_distance_nature','Cultural distance versus CI (three K values)',{**{p:table(cult[k]) for p,k in zip('abc',cult)},'original_statistics':[['key','value']]+flatten(validation)},'a=K200, b=K500, c=K1000. Original cross-country and missing-value filters are preserved. The x variable is cultdist and the y variable is ci_symmetric. Out-of-range observations are retained; use the axis limits in the original script.','code/cultural_validation/plot_nature_style.py')
+export('ci_vs_cultural_distance_nature_k1000','Cultural distance versus CI (K1000)',{'a':table(cult['1000'])},'Uses the same observations as panel c of the three-K figure. The two-sided Spearman country-label permutation P value was recomputed using the original function; see cultural_test_results.csv in the package root.','code/k1000_validation_figures/plot_k1000_validation.py')
 pairs=read('morphology_concordance_validation/moco_morphology_similarity_pairs.csv');morph={}
 for k in cult:
  morph[k]=[{**r,'k':k,'ci_symmetric':lookup[(k,tuple(sorted((r['city_1'],r['city_2']))))]['ci_symmetric']} for r in pairs]
  assert len(morph[k])==8385
 mstats=read('morphology_concordance_validation/morphology_concordance_results.csv')
-export('morphology_similarity_vs_ci','形态相似性与 CI（三个 K）',{**{p:table(morph[k]) for p,k in zip('abc',cult)},'分组统计':table(read('morphology_concordance_validation/morphology_similarity_quintiles.csv')),'检验结果':table(mstats)},'a=K200，b=K500，c=K1000；primary_similarity_quintile 为原始五分位组，ci_symmetric 为纵轴。保留全部 MoCo 相似度字段，未重新分组。箱须为5/95百分位规则。','code/morphology_concordance_validation/plot_morphology_concordance.py')
+export('morphology_similarity_vs_ci','Morphology similarity versus CI (three K values)',{**{p:table(morph[k]) for p,k in zip('abc',cult)},'group_statistics':table(read('morphology_concordance_validation/morphology_similarity_quintiles.csv')),'test_results':table(mstats)},'a=K200, b=K500, c=K1000. primary_similarity_quintile contains the original quintile labels; ci_symmetric is the y variable. All MoCo similarity fields and original groups are retained. Whiskers follow the 5th/95th percentile rule.','code/morphology_concordance_validation/plot_morphology_concordance.py')
 geo=[];breaks=[1000,2500,5000,7500,10000,15000];labels=['<1000','1000–2500','2500–5000','5000–7500','7500–10000','10000–15000','>=15000']
 for r in ci:
  if r['k']!='1000':continue
@@ -98,14 +98,14 @@ def boxes(rows,group):
   lw=min(x for x in v if x>=lo);uw=max(x for x in v if x<=hi)
   result.append({'group':g,'n':len(v),'median':quant(v,.5),'q1':q1,'q3':q3,'p05':lo,'p95':hi,'lower_whisker':min(lw,q1),'upper_whisker':max(uw,q3)})
  return result
-export('ci_vs_geographic_distance_nature','地理距离分组与 CI（K1000）',{'a':table(geo),'a_箱线统计':table(boxes(geo,'distance_group')),'检验结果':table(read('geographic_baseline_validation/geographic_baseline_results.csv'))},'按原脚本从城市经纬度以半径6371.0088km计算大圆距离，分为7组；不是文化分析中的 CEPII 国家距离。箱须取5/95百分位以内最外侧观测值。','code/geographic_baseline_validation/plot_geographic_baseline.py')
+export('ci_vs_geographic_distance_nature','Geographic distance groups versus CI (K1000)',{'a':table(geo),'a_boxplot_statistics':table(boxes(geo,'distance_group')),'test_results':table(read('geographic_baseline_validation/geographic_baseline_results.csv'))},'Great-circle distances are calculated from city coordinates using the original Earth radius of 6371.0088 km and divided into seven groups. These are not the CEPII country distances used in the cultural analysis. Whiskers are the outermost observations within the 5th/95th percentile bounds.','code/geographic_baseline_validation/plot_geographic_baseline.py')
 activation=read('global_ci_activation/city_ci_activation_summary.csv');acc=collections.defaultdict(list)
 for r in ci:
  for city in (r['city_1'],r['city_2']):acc[(r['k'],city)].append(float(r['ci_symmetric']))
 byk=[{'k':k,'city':c,'n_partners':len(v),'mean_ci':sum(v)/len(v)} for (k,c),v in sorted(acc.items())];assert all(r['n_partners']==129 for r in byk)
 for r in activation:
  val=sum(sum(acc[(k,r['city'])])/129 for k in cult)/3;assert abs(val-float(r['mean_ci_activation']))<1e-12
-export('global_ci_activation_map','全球城市 CI 地图',{'a':table(activation),'各K城市均值':table(byk)},'a 为原图的130个城市点及经纬度，mean_ci_activation 为跨三个 K 的平均对称 CI；已从城市对数据复核。底图边界文件未包含。','code/global_ci_activation/plot_global_ci_activation.py')
+export('global_ci_activation_map','Global city CI activation map',{'a':table(activation),'city_means_by_K':table(byk)},'Panel a contains the 130 city points and their coordinates. mean_ci_activation is the mean symmetric CI across all three K values, verified against the city-pair data. Basemap boundary files are not included.','code/global_ci_activation/plot_global_ci_activation.py')
 fe=[r for r in read('dyadic_dependence_validation/shared_city_fixed_effects_results.csv') if r['k']=='1000' and r['model'] in ('source_city','target_city','source_and_target_city')]
 control=[r for r in read('dyadic_dependence_validation/city_label_permutation_regression_results.csv') if r['k']=='1000' and r['predictor']=='historical_connection']
 diag=read('dyadic_dependence_validation/dependence_diagnostics_results.csv')
@@ -134,8 +134,8 @@ for field,stats in [('direct_tie',direct),('shared_regime',regime)]:
   records=historical[r['k']];pos=[float(t['ci_symmetric']) for t in records if t[field]];neg=[float(t['ci_symmetric']) for t in records if not t[field]]
   assert len(pos)==int(r['n_'+field+'_pairs']);assert abs(sum(pos)/len(pos)-float(r['mean_ci_'+field]))<1e-12;assert abs(sum(neg)/len(neg)-float(r['mean_ci_no_'+field]))<1e-12
   checks.append({'k':r['k'],'group':field,'n_positive':len(pos),'means_match_original':True})
-for stem,title,stats,field,script in [('direct_tie_vs_ci','直接历史联系与 CI',direct,'direct_tie','direct_tie_layer_validation/plot_direct_tie.py'),('shared_regime_vs_ci','共同历史政权与 CI',regime,'shared_regime','shared_regime_validation/plot_shared_regime.py')]:
- export(stem,title,{**{p:table(historical[k]) for p,k in zip('abc',cult)},**{p+'_箱线统计':table(boxes(historical[k],field)) for p,k in zip('abc',cult)},'检验结果':table(stats)},'a=K200，b=K500，c=K1000；'+field+'为原图0/1分组，ci_symmetric为纵轴。城市对样本数和两组均值与原保存结果核对通过。','code/'+script)
+for stem,title,stats,field,script in [('direct_tie_vs_ci','Direct historical ties versus CI',direct,'direct_tie','direct_tie_layer_validation/plot_direct_tie.py'),('shared_regime_vs_ci','Shared historical regime versus CI',regime,'shared_regime','shared_regime_validation/plot_shared_regime.py')]:
+ export(stem,title,{**{p:table(historical[k]) for p,k in zip('abc',cult)},**{p+'_boxplot_statistics':table(boxes(historical[k],field)) for p,k in zip('abc',cult)},'test_results':table(stats)},'a=K200, b=K500, c=K1000. '+field+' is the original binary group label; ci_symmetric is the y variable. City-pair counts and both group means match the saved results.','code/'+script)
 # Fix the diagnostic country grouping from the historical workbook, not ISO codes.
 hlookup={tuple(sorted((r['city_1'],r['city_2']))):r for r in historical['1000']}
 dyad=[]
@@ -148,7 +148,7 @@ index[:]=[r for r in index if r['figure']!='dyadic_dependence_diagnostics_k1000'
 folder=O/'dyadic_dependence_diagnostics_k1000'
 for f in folder.glob('*.csv'):f.unlink()
 checks[:]=[r for r in checks if r.get('file')!='dyadic_dependence_diagnostics_k1000.xlsx' and 'same_country_mapping_pairs' not in r]
-export('dyadic_dependence_diagnostics_k1000','城市对依赖性诊断',{'a':table(dyad),'a_箱线统计':table(boxes(dyad,'distance_group')),'b':table(dyad),'b_箱线统计':table(boxes(dyad,'same_country')),'c':table(fe),'d':table(control),'诊断统计':table(diag)},'a地理距离；b同国/跨国（历史工作簿国家名，182同国对）；c城市固定效应R²；d控制变量后的历史联系系数。a/b为观测明细，c/d为绘图柱高及已保存检验结果。same_country_iso仅作为差异审计辅助列。','code/dyadic_dependence_validation/plot_dyadic_dependence_validation.py')
+export('dyadic_dependence_diagnostics_k1000','Dyadic dependence diagnostics',{'a':table(dyad),'a_boxplot_statistics':table(boxes(dyad,'distance_group')),'b':table(dyad),'b_boxplot_statistics':table(boxes(dyad,'same_country')),'c':table(fe),'d':table(control),'diagnostic_statistics':table(diag)},'a=geographic distance; b=same-country versus cross-country pairs using country names from the historical workbook (182 same-country pairs); c=city fixed-effect R-squared; d=historical-tie coefficients after adjustment for controls. Panels a/b contain observations; c/d contain plotted bar values and saved test results. same_country_iso is an auxiliary audit field only.','code/dyadic_dependence_validation/plot_dyadic_dependence_validation.py')
 # Reconstruct five interaction layers on a copy, preserving the original download.
 inputs=O/'input_workbooks';inputs.mkdir(exist_ok=True);shutil.copy2(hist,inputs/hist.name)
 builder=module_at('five_type_builder',CODE/'five_type_interaction_validation/build_five_type_layers.py');builder.WORKBOOK=inputs/'historical_five_type_derived.xlsx';shutil.copy2(hist,builder.WORKBOOK);builder.main()
@@ -162,11 +162,11 @@ for r in fstats:
  v=sorted(float(x['ci_symmetric']) for x in five if x['category_code']==r['category_code']);assert len(v)==int(r['n_city_pairs'])
  for key,value in [('mean_ci',sum(v)/len(v)),('median_ci',quant(v,.5)),('q25_ci',quant(v,.25)),('q75_ci',quant(v,.75))]:assert abs(value-float(r[key]))<1e-12,(r['category_code'],key)
  checks.append({'category':r['category_code'],'n':len(v),'mean_median_quartiles_match':True})
-export('five_interaction_types_vs_ci','五类历史互动与 CI',{'a':table(five),'a_箱线统计':table(boxes(five,'category_code')),'原分组统计':table(fstats)},'K1000；按照原build_five_type_layers.py从源证据重建；一对城市可出现在多个类别。保留证据、城市对和CI；五组样本数、均值、中位数、四分位数全部与旧结果匹配。','code/five_type_interaction_validation/plot_five_type_ci.py')
-export('combined_validation_k1000','两分图组合（K1000）',{'a':table(historical['1000']),'a_箱线统计':table(boxes(historical['1000'],'direct_tie')),'b':table(morph['1000']),'b_箱线统计':table(boxes(morph['1000'],'primary_similarity_quintile')),'a_检验结果':table([r for r in direct if r['k']=='1000']),'b_检验结果':table([r for r in mstats if r['k']=='1000'])},'a=直接历史联系（direct_tie分组），b=形态相似性（primary_similarity_quintile分组）。','code/k1000_validation_figures/plot_k1000_validation.py')
-export('combined_cultural_direct_morphology_k1000','三分图组合（K1000）',{'a':table(cult['1000']),'b':table(historical['1000']),'b_箱线统计':table(boxes(historical['1000'],'direct_tie')),'c':table(morph['1000']),'c_箱线统计':table(boxes(morph['1000'],'primary_similarity_quintile'))},'a=文化距离，b=直接历史联系，c=形态相似性。全部面板明细完整；双侧文化置换检验见文化检验结果.csv。','code/k1000_validation_figures/plot_k1000_validation.py')
+export('five_interaction_types_vs_ci','Five historical interaction types versus CI',{'a':table(five),'a_boxplot_statistics':table(boxes(five,'category_code')),'original_group_statistics':table(fstats)},'K1000. Rebuilt from source evidence using the original build_five_type_layers.py. A city pair may belong to multiple categories. Evidence, city pairs and CI are retained. Counts, means, medians and quartiles for all five groups match the saved results.','code/five_type_interaction_validation/plot_five_type_ci.py')
+export('combined_validation_k1000','Two-panel validation (K1000)',{'a':table(historical['1000']),'a_boxplot_statistics':table(boxes(historical['1000'],'direct_tie')),'b':table(morph['1000']),'b_boxplot_statistics':table(boxes(morph['1000'],'primary_similarity_quintile')),'a_test_results':table([r for r in direct if r['k']=='1000']),'b_test_results':table([r for r in mstats if r['k']=='1000'])},'a=direct historical ties, grouped by direct_tie; b=morphology similarity, grouped by primary_similarity_quintile.','code/k1000_validation_figures/plot_k1000_validation.py')
+export('combined_cultural_direct_morphology_k1000','Three-panel validation (K1000)',{'a':table(cult['1000']),'b':table(historical['1000']),'b_boxplot_statistics':table(boxes(historical['1000'],'direct_tie')),'c':table(morph['1000']),'c_boxplot_statistics':table(boxes(morph['1000'],'primary_similarity_quintile'))},'a=cultural distance, b=direct historical ties, c=morphology similarity. Observation-level data are complete for all panels. See cultural_test_results.csv for the two-sided cultural permutation test.','code/k1000_validation_figures/plot_k1000_validation.py')
 # The script also defines a four-panel figure, so supply its source data separately.
-export('combined_external_validation_k1000','四分图组合（脚本定义，原成图未跟踪）',{'a':table(cult['1000']),'b':table(historical['1000']),'c':table(historical['1000']),'d':table(morph['1000'])},'a文化距离，b直接历史联系，c共同历史政权，d形态相似性。此四分图由现有脚本定义，当前Git未跟踪对应原图；不冒充已找回成图。','code/k1000_validation_figures/plot_k1000_validation.py')
+export('combined_external_validation_k1000','Four-panel validation (script-defined; original image not tracked)',{'a':table(cult['1000']),'b':table(historical['1000']),'c':table(historical['1000']),'d':table(morph['1000'])},'a=cultural distance, b=direct historical ties, c=shared historical regimes, d=morphology similarity. This four-panel figure is defined by the existing script, but its original rendered image is not tracked in Git. It is not presented as a recovered original image.','code/k1000_validation_figures/plot_k1000_validation.py')
 # Recompute the exact two-sided country-label Spearman annotation used by K1000.
 import ast,numpy as np
 from scipy import stats
@@ -175,7 +175,7 @@ node=next(n for n in source.body if isinstance(n,ast.FunctionDef) and n.name=='c
 env={'np':np,'stats':stats};exec(compile(ast.Module(body=[node],type_ignores=[]),'original_permutation_function','exec'),env)
 cf=pd.DataFrame(cult['1000']);cf['cultdist']=pd.to_numeric(cf['cultdist']);cf['ci_symmetric']=pd.to_numeric(cf['ci_symmetric'])
 rho,pvalue=env['cultural_spearman_permutation'](cf)
-with open(O/'文化检验结果.csv','w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows([['k','n_pairs','spearman_rho','two_sided_country_label_permutation_p','attempted_permutations','seed'],[1000,len(cf),rho,pvalue,9999,20260803]])
+with open(O/'cultural_test_results.csv','w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows([['k','n_pairs','spearman_rho','two_sided_country_label_permutation_p','attempted_permutations','seed'],[1000,len(cf),rho,pvalue,9999,20260803]])
 checks.append({'cultural_k1000_spearman_rho':rho,'country_permutation_p_two_sided':pvalue})
 # Preserve a unified pair audit table across all K values.
 allhistorical=[r for k in cult for r in historical[k]]
@@ -191,8 +191,8 @@ for record in index:
   candidates.append(INPUT/stem/(stem+suffix))
   for p in candidates:
    if p.is_file():shutil.copy2(p,O/stem/p.name);restored+=1;break
-workbook(O/'00_图与数据索引.xlsx',{'图表索引':table(index)})
-with open(O/'00_图与数据索引.csv','w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows(table(index))
+workbook(O/'00_figure_data_index.xlsx',{'figure_index':table(index)})
+with open(O/'00_figure_data_index.csv','w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows(table(index))
 # Retain source tables and scripts with provenance, enabling trace-back independent of this workspace.
 raw=O/'source_tables';raw.mkdir(exist_ok=True)
 for p in R.glob('*/*'):
@@ -200,8 +200,8 @@ for p in R.glob('*/*'):
   dest=raw/p.parent.name/p.name;dest.parent.mkdir(exist_ok=True);shutil.copy2(p,dest)
 shutil.copytree(CODE,O/'plotting_code',dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__','*.pyc'))
 shutil.copy2(__file__,O/Path(__file__).name)
-(O/'检查结果.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2))
-(O/'说明.txt').write_text('历史绘图源数据完整包\n\nFig1.xlsx仅作为格式参照，本包没有使用Fig1的数据。包含11张已保存旧图及脚本定义的额外四分图，全部面板绘图数据已补齐。每张图一个Excel，a/b/c/d对应原面板，并附CSV、统计表。PNG/PDF为Git恢复的原图副本，不是本次重绘。\n\n历史工作簿原件保存在input_workbooks；五类互动在副本上按原规则生成。直接联系1848对，共同政权1880对；五类互动样本数1814、13、23、1809、43；诊断同国182对。样本数及组均值/四分位数均与原结果核对。历史工作簿国家分类与ISO分类不同，诊断图严格使用原工作簿。\n\n箱线图沿用5/95百分位箱须。source_tables保留原结果表，plotting_code保留绘图代码。c/d回归柱图提供原柱高与检验结果，不代表本次重新拟合底层模型。K1000文化双侧国家标签置换检验已按原函数、seed=20260803、9999次重算，见文化检验结果.csv；不同版本图的检验定义请勿混用。\n\n重跑：安装openpyxl numpy pandas scipy，设置PCL_ROOT为原PCL项目路径，PCL_OUTPUT为新输出目录，运行organize_complete_figures.py。在发布包内优先读取自带source_tables和plotting_code。\n',encoding='utf-8')
+(O/'validation_results.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2))
+(O/'Notes.txt').write_text('Complete source-data package for historical figures\n\nFig1.xlsx was used only as a formatting reference; none of its data are included. The package contains complete panel data for 11 saved figures and one additional script-defined four-panel figure. Each figure has an Excel workbook with a/b/c/d panel sheets, CSV files and statistics. PNG/PDF files are copies of the original Git-tracked figures, not newly rendered figures.\n\nThe historical workbook is in input_workbooks. Its Chinese definition text has been translated into English; numerical values, city names and group labels are unchanged. Five interaction layers were generated on a copy using the original rules. There are 1848 direct-tie pairs, 1880 shared-regime pairs, and 1814/13/23/1809/43 pairs in the five interaction categories. The diagnostic historical-country grouping has 182 same-country pairs. Counts, means and quartiles were checked against saved results. Historical country labels differ from ISO labels; the diagnostic figure follows the original historical labels.\n\nBoxplots use the original 5th/95th percentile whisker rule. source_tables contains saved result tables; plotting_code contains original plotting code. Regression panels c/d provide saved bar values and test results, not newly refitted models. The K1000 two-sided country-label cultural permutation test was recomputed with the original function, seed 20260803 and 9999 permutations. See cultural_test_results.csv; test definitions differ between figure versions.\n\nTo rebuild, install openpyxl, numpy, pandas and scipy, set PCL_ROOT to the project path and PCL_OUTPUT to a new output directory, and run organize_complete_figures.py. The published package preferentially uses its bundled source_tables and plotting_code.\n',encoding='utf-8')
 manifest=[]
 for p in sorted(O.rglob('*')):
  if p.is_file():manifest.append({'file':str(p.relative_to(O)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})

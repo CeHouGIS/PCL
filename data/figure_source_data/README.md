@@ -1,21 +1,21 @@
-# 旧图绘图源数据
+# Source data for previously generated figures
 
-本目录按已有图的分图整理 Excel 与 CSV；`Fig1.xlsx` 仅作为格式参照，其数据未用于本目录。
+This directory organizes Excel and CSV tables by figure panel. `Fig1.xlsx` was used only as a formatting reference; its data are not included.
 
-- 11 张已有图的绘图数据已补齐，并附原 PNG/PDF。
-- 另提供 `combined_external_validation_k1000` 四分图的源数据；该图由原脚本定义，但没有跟踪的原成图。
-- [图与数据索引](00_图与数据索引.xlsx)列出每图对应工作簿。各表的 a/b/c/d 对应原面板；箱线图另有统计表。
-- [核对结果](检查结果.json)记录 Excel 单元格回读、城市距离、历史分组与旧统计结果的校验。
+- Complete plotting data for 11 saved figures, with their original PNG/PDF images.
+- Source data for the additional script-defined `combined_external_validation_k1000` four-panel figure. Its original rendered image is not tracked in Git.
+- Start with the [figure and data index](00_figure_data_index.xlsx). Sheets a/b/c/d correspond to the original figure panels; boxplots also have summary tables.
+- [Validation results](validation_results.json) record workbook readback checks and comparisons against saved distances, historical group counts and statistics.
 
-原始历史工作簿及从副本生成的五类互动工作簿在 `input_workbooks/`。原结果表保存在 `source_tables/`，原绘图脚本保存在 `plotting_code/`。新增的城市对总表包含 K=200/500/1000、历史城市名、国家、直接联系和共同政权标签。
+`input_workbooks/` contains the historical input workbook and the derived five-type interaction workbook. `source_tables/` retains saved analysis tables, and `plotting_code/` retains plotting scripts. The combined city-pair table includes K=200/500/1000, historical city names, countries, direct-tie labels and shared-regime labels.
 
-## 已验证
+## Validation
 
-130 城市，每个 K 有 8,385 个无序城市对。直接联系 1,848 对，共同政权 1,880 对；五类互动依次有 1,814、13、23、1,809、43 对（类别可重叠）。诊断图沿用历史工作簿的国家标签，同国 182 对，不能替换为 ISO 映射的 180 对。
+There are 130 cities and 8,385 unordered city pairs per K. Direct ties cover 1,848 pairs and shared regimes cover 1,880 pairs. The five interaction categories contain 1,814, 13, 23, 1,809 and 43 pairs respectively; categories can overlap. The diagnostic figure uses historical country labels, giving 182 same-country pairs, rather than the 180 pairs obtained from ISO labels.
 
-箱须遵循原脚本的 5/95 百分位规则。K1000 文化图含 4,693 对城市，按原函数、9999 次置换、随机种子 20260803 重算得到 Spearman rho=-0.4433247195366277，双侧 P=0.0001。其他回归柱高和检验值沿用已保存结果，本次未重新拟合所有模型。
+Whiskers follow the original 5th/95th percentile rule. The K1000 cultural-distance figure uses 4,693 pairs. The original permutation function with 9,999 permutations and seed 20260803 gives Spearman rho=-0.4433247195366277 and two-sided P=0.0001. Other regression bar values and test results are taken from saved outputs; the underlying models were not all refitted.
 
-## 重建数据包
+## Rebuild
 
 ```bash
 python3 -m venv .venv-source-data
@@ -23,6 +23,14 @@ python3 -m venv .venv-source-data
 PCL_OUTPUT=/tmp/pcl-figure-source-rebuilt .venv-source-data/bin/python data/figure_source_data/organize_complete_figures.py
 ```
 
-脚本优先使用本目录附带的输入表和代码。输出到指定的新目录，同时生成 ZIP；原始输入工作簿不被覆盖。各图中的 PNG/PDF 是已有成图副本，数据重建不等于重新运行所有绘图脚本。
+The script prefers bundled input tables and code. It writes a new output directory and ZIP archive without overwriting the input workbook. The included PNG/PDF files are copies of existing figures; rebuilding the tables does not rerun every plotting script.
 
-输入历史工作簿 SHA-256：`26a8b12787646e5a7dbfe0597e711f5bc23ea77171ee1ab3ac1b414104fbffba`。
+## English translation and provenance
+
+File names, sheet names, titles, notes and the 12 Chinese definition strings in the historical input workbook have been translated into English. Numerical cells, formulas, city names and group labels are unchanged. The original downloaded workbook remains available in the previous Git commit; its bytes are not identical to the translated workbook.
+
+Original downloaded workbook SHA-256: `26a8b12787646e5a7dbfe0597e711f5bc23ea77171ee1ab3ac1b414104fbffba`.
+
+English workbook SHA-256: `a75f7c4708b1b53dafe261ddbad7cf6d52cad43b16c3abb84c8982eb724c9745`.
+
+See [translation validation](english_translation_validation.json) for per-workbook hashes and numerical/formula preservation checks.

@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,shared_regime_vs_ci
+Content,Shared historical regime versus CI
+Status,Complete plotting data
+Source script,code/shared_regime_validation/plot_shared_regime.py
+Notes,a=K200, b=K500, c=K1000. shared_regime is the original binary group label; ci_symmetric is the y variable. City-pair counts and both group means match the saved results.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

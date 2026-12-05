@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,morphology_similarity_vs_ci
+Content,Morphology similarity versus CI (three K values)
+Status,Complete plotting data
+Source script,code/morphology_concordance_validation/plot_morphology_concordance.py
+Notes,a=K200, b=K500, c=K1000. primary_similarity_quintile contains the original quintile labels; ci_symmetric is the y variable. All MoCo similarity fields and original groups are retained. Whiskers follow the 5th/95th percentile rule.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

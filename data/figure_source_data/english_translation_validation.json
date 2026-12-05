@@ -1,0 +1,97 @@
+{
+  "scope": "Figure source-data package",
+  "workbooks": [
+    {
+      "file": "00_figure_data_index.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "fd627e65ab551dfdc859c86bb878b64199d8ae40a4a9244e5c8f7518db88c834",
+      "english_sha256": "2361d665b916aecce1f0eb549d6d2655a7c5373a359b20d9f46d0bc05b6937ff"
+    },
+    {
+      "file": "ci_vs_cultural_distance_nature/ci_vs_cultural_distance_nature.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "8a8b6c9c7f7c435578895510c1649c895bca298043b2a3f7abba0f4267f90987",
+      "english_sha256": "ea7ccb26cb4b36592587e177107d4d3a65cc06dc158761d7bba48f5f139a89a3"
+    },
+    {
+      "file": "ci_vs_cultural_distance_nature_k1000/ci_vs_cultural_distance_nature_k1000.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "66195f0590e06f46c233df9e343209ab47344513040159f6ef6e932897194a77",
+      "english_sha256": "2d8bd0685784b8cdacb172a0f68d8ea59f2f0f0cefb2bb30617ecb0e9be3b0bb"
+    },
+    {
+      "file": "ci_vs_geographic_distance_nature/ci_vs_geographic_distance_nature.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "b55691707b71d22b11f7d2803e0891d665a36ba84d82cda062c5d569fb910de5",
+      "english_sha256": "d6655d6a8f0cba9ea698ba5639964ecd55578cd7ae1e3e1151942f162719e12c"
+    },
+    {
+      "file": "combined_cultural_direct_morphology_k1000/combined_cultural_direct_morphology_k1000.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "1f3adc9554afa363d09231050c6792b67a785892b0600e462643a2aea81ca73f",
+      "english_sha256": "a8826fbab37759e2efa19f9e72f88e17653b0395c7e95ba9cba94beda7943a87"
+    },
+    {
+      "file": "combined_external_validation_k1000/combined_external_validation_k1000.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "e84019d53208f297ee119c67df1112c5e6e4448f0872c1d54966b9e5256fe473",
+      "english_sha256": "7bc1db38752b2ecc3e369bc253e73059b2f7cd903e6b4e89838bc6b9f75be293"
+    },
+    {
+      "file": "combined_validation_k1000/combined_validation_k1000.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "a949a3653850467d2933c4104fd00d650eb5ee35f06c03131e73ef25d2cb840c",
+      "english_sha256": "2de558d269fff9fe23078043e2f95676089fbd377ee8da813da96f391ac6c02f"
+    },
+    {
+      "file": "direct_tie_vs_ci/direct_tie_vs_ci.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "d5b8ae046346020e832e36a23d1b748e98ceace480535413dfd13c5d083e35df",
+      "english_sha256": "7a810bcc5008cf8dc7e32e7304a488efeaffa9f55405dcbc2c1fefe9db0eca55"
+    },
+    {
+      "file": "dyadic_dependence_diagnostics_k1000/dyadic_dependence_diagnostics_k1000.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "8afcd4564c036f810258079197afca95a5f3466d8f6fd4328ca476c2a37ae6a1",
+      "english_sha256": "a924baca3c9d0a808cbba2035e3d8100937d1636435f7a9d1ae7491a2f634af3"
+    },
+    {
+      "file": "five_interaction_types_vs_ci/five_interaction_types_vs_ci.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "547ebc176150027d8d9009eb8c012d0911ac7a6e8ef2364ca3e2111c556389a4",
+      "english_sha256": "b1d90f3fb2c8c3fb3a3eb982b9abcae599825b2b73dab83278226bc5120c1fc9"
+    },
+    {
+      "file": "global_ci_activation_map/global_ci_activation_map.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "d49e455ffe94f2fd719b1582e1f4a086c134ce29bb5860957a410bae94ef8f10",
+      "english_sha256": "febd6c1cf07f4abf32d1b47f52e62b8576d3a6d9de01ce6121fb41063fe3f592"
+    },
+    {
+      "file": "input_workbooks/historical_city_connection_layers_138x138.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "26a8b12787646e5a7dbfe0597e711f5bc23ea77171ee1ab3ac1b414104fbffba",
+      "english_sha256": "a75f7c4708b1b53dafe261ddbad7cf6d52cad43b16c3abb84c8982eb724c9745"
+    },
+    {
+      "file": "input_workbooks/historical_five_type_derived.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "6d2da7385dac66358eca2aa88b42c7ff4170c1abafc758e12d4119f3a54fa4e2",
+      "english_sha256": "6d2da7385dac66358eca2aa88b42c7ff4170c1abafc758e12d4119f3a54fa4e2"
+    },
+    {
+      "file": "morphology_similarity_vs_ci/morphology_similarity_vs_ci.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "51a9e1abc61030918b52e015d63e323a0bdbf964d4f465e0a952289b52c91fda",
+      "english_sha256": "f78dc5d68b2dcfad83d26edd77a2e3839e27fb687c5dcb0a16a08b24a2794281"
+    },
+    {
+      "file": "shared_regime_vs_ci/shared_regime_vs_ci.xlsx",
+      "numeric_cells_and_formulas_unchanged": true,
+      "source_sha256": "f6ea4865c2eb292394b21f583ffa303316ef239f437dedeb80b9249b7832dae3",
+      "english_sha256": "cd598f6d6a13f36a5e43837f7a225626712085fd6cf1e97fcce12a8615ad7d05"
+    }
+  ],
+  "numerical_values_and_formulas_preserved": true,
+  "translated_workbook_definitions": 12
+}

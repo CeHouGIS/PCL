@@ -37,4 +37,4 @@ The geographic-distance baseline, including Spearman correlations and single-pre
 
 ## Figure source data
 
-[Download and inspect the organized figure data](data/figure_source_data/README.md): per-panel Excel/CSV tables for 11 saved figures plus the script-defined four-panel figure, historical input workbooks, original figure previews, reproducible preparation code, and validation records. Start with the [figure index](data/figure_source_data/00_图与数据索引.xlsx).
+[Download and inspect the organized figure data](data/figure_source_data/README.md): per-panel Excel/CSV tables for 11 saved figures plus the script-defined four-panel figure, historical input workbooks, original figure previews, reproducible preparation code, and validation records. Start with the [figure index](data/figure_source_data/00_figure_data_index.xlsx).

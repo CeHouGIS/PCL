@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,combined_validation_k1000
+Content,Two-panel validation (K1000)
+Status,Complete plotting data
+Source script,code/k1000_validation_figures/plot_k1000_validation.py
+Notes,a=direct historical ties, grouped by direct_tie; b=morphology similarity, grouped by primary_similarity_quintile.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,five_interaction_types_vs_ci
+Content,Five historical interaction types versus CI
+Status,Complete plotting data
+Source script,code/five_type_interaction_validation/plot_five_type_ci.py
+Notes,K1000. Rebuilt from source evidence using the original build_five_type_layers.py. A city pair may belong to multiple categories. Evidence, city pairs and CI are retained. Counts, means, medians and quartiles for all five groups match the saved results.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

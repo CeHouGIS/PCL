@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,global_ci_activation_map
+Content,Global city CI activation map
+Status,Complete plotting data
+Source script,code/global_ci_activation/plot_global_ci_activation.py
+Notes,Panel a contains the 130 city points and their coordinates. mean_ci_activation is the mean symmetric CI across all three K values, verified against the city-pair data. Basemap boundary files are not included.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

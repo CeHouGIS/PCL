@@ -1,7 +1,0 @@
-﻿项目,说明
-原图,global_ci_activation_map
-内容,全球城市 CI 地图
-状态,绘图明细完整
-来源脚本,code/global_ci_activation/plot_global_ci_activation.py
-说明,a 为原图的130个城市点及经纬度，mean_ci_activation 为跨三个 K 的平均对称 CI；已从城市对数据复核。底图边界文件未包含。
-数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。

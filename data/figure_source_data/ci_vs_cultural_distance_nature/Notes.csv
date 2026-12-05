@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,ci_vs_cultural_distance_nature
+Content,Cultural distance versus CI (three K values)
+Status,Complete plotting data
+Source script,code/cultural_validation/plot_nature_style.py
+Notes,a=K200, b=K500, c=K1000. Original cross-country and missing-value filters are preserved. The x variable is cultdist and the y variable is ci_symmetric. Out-of-range observations are retained; use the axis limits in the original script.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

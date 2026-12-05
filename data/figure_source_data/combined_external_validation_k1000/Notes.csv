@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,combined_external_validation_k1000
+Content,Four-panel validation (script-defined; original image not tracked)
+Status,Complete plotting data
+Source script,code/k1000_validation_figures/plot_k1000_validation.py
+Notes,a=cultural distance, b=direct historical ties, c=shared historical regimes, d=morphology similarity. This four-panel figure is defined by the existing script, but its original rendered image is not tracked in Git. It is not presented as a recovered original image.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

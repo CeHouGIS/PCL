@@ -1,7 +1,0 @@
-﻿项目,说明
-原图,ci_vs_cultural_distance_nature_k1000
-内容,文化距离与 CI（K1000）
-状态,绘图明细完整
-来源脚本,code/k1000_validation_figures/plot_k1000_validation.py
-说明,与三 K 图的 c 表使用同一批绘图样本。双侧 Spearman 国家标签置换 P 值已按原函数重算，见顶层文化检验结果.csv。
-数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。

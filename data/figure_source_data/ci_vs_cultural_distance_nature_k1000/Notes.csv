@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,ci_vs_cultural_distance_nature_k1000
+Content,Cultural distance versus CI (K1000)
+Status,Complete plotting data
+Source script,code/k1000_validation_figures/plot_k1000_validation.py
+Notes,Uses the same observations as panel c of the three-K figure. The two-sided Spearman country-label permutation P value was recomputed using the original function; see cultural_test_results.csv in the package root.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.
