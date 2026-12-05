@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,combined_cultural_direct_morphology_k1000
+Content,Three-panel validation (K1000)
+Status,Complete plotting data
+Source script,code/k1000_validation_figures/plot_k1000_validation.py
+Notes,a=cultural distance, b=direct historical ties, c=morphology similarity. Observation-level data are complete for all panels. See cultural_test_results.csv for the two-sided cultural permutation test.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.
