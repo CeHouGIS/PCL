@@ -1,15 +1,23 @@
 [
   {
-    "file": "00_图与数据索引.csv",
-    "sha256": "9c3e98e8b4f17e705ebb8544e0f78bc22c2c6c2f66cc6e719bda4d0c24c161dd"
+    "file": "00_figure_data_index.csv",
+    "sha256": "943be35a4329a55d54fe2767902e5445611ad5f0f525725e06b99821deab25c8"
   },
   {
-    "file": "00_图与数据索引.xlsx",
-    "sha256": "fd627e65ab551dfdc859c86bb878b64199d8ae40a4a9244e5c8f7518db88c834"
+    "file": "00_figure_data_index.xlsx",
+    "sha256": "2361d665b916aecce1f0eb549d6d2655a7c5373a359b20d9f46d0bc05b6937ff"
+  },
+  {
+    "file": "Notes.txt",
+    "sha256": "f0700d915135e9695b261894a7018f8dcc407efbba8fef389f0038ac49e6a801"
   },
   {
     "file": "README.md",
-    "sha256": "9d6901d73ca5e7fab065f4fab07f42527c4737893cf51a2815ee72abd692827b"
+    "sha256": "86d7e6f5496639a59aa97ed50a789f1026ea75e7ecee2282cd4218fade0a2210"
+  },
+  {
+    "file": "ci_vs_cultural_distance_nature/Notes.csv",
+    "sha256": "00977d4d969dae03ab81af7d565e15a81da8a3b069068ff8fdffec4ecfe6b4a0"
   },
   {
     "file": "ci_vs_cultural_distance_nature/a.csv",
@@ -33,15 +41,15 @@
   },
   {
     "file": "ci_vs_cultural_distance_nature/ci_vs_cultural_distance_nature.xlsx",
-    "sha256": "8a8b6c9c7f7c435578895510c1649c895bca298043b2a3f7abba0f4267f90987"
+    "sha256": "ea7ccb26cb4b36592587e177107d4d3a65cc06dc158761d7bba48f5f139a89a3"
   },
   {
-    "file": "ci_vs_cultural_distance_nature/原统计结果.csv",
-    "sha256": "7e897b2bb547c7232bc1e8dbc8d87e67f4b17ed5e8ae8b742ada56ebb6f3bfa5"
+    "file": "ci_vs_cultural_distance_nature/original_statistics.csv",
+    "sha256": "e987338b44d2cc37794babd7f329aa10de0480fc0b7d84f5ac049ed337bad968"
   },
   {
-    "file": "ci_vs_cultural_distance_nature/说明.csv",
-    "sha256": "8c4d861ef829f958682ecd04f5d5b709d9d7643728438a71e5bc468af8e72e60"
+    "file": "ci_vs_cultural_distance_nature_k1000/Notes.csv",
+    "sha256": "27afb96a3342ab335d1f2ac1cd2936d1eb4bda3a7db49989a069a11e1c3aed7a"
   },
   {
     "file": "ci_vs_cultural_distance_nature_k1000/a.csv",
@@ -57,19 +65,19 @@
   },
   {
     "file": "ci_vs_cultural_distance_nature_k1000/ci_vs_cultural_distance_nature_k1000.xlsx",
-    "sha256": "66195f0590e06f46c233df9e343209ab47344513040159f6ef6e932897194a77"
+    "sha256": "2d8bd0685784b8cdacb172a0f68d8ea59f2f0f0cefb2bb30617ecb0e9be3b0bb"
   },
   {
-    "file": "ci_vs_cultural_distance_nature_k1000/说明.csv",
-    "sha256": "39004711a8b0b8bd0e8db7a240a9ccc2fd64c45984a5f1b3325fb9d5bc7e333b"
+    "file": "ci_vs_geographic_distance_nature/Notes.csv",
+    "sha256": "9e835e114b292b25f1d48ba5eff2f638fe927780686611275d6d6f2f71584388"
   },
   {
     "file": "ci_vs_geographic_distance_nature/a.csv",
     "sha256": "2e018adb09613b9d105c7582ef2acea7a8f81d3c49a7f0f183e9029188c9dfe2"
   },
   {
-    "file": "ci_vs_geographic_distance_nature/a_箱线统计.csv",
-    "sha256": "74d231b83b913ba5a2641189ef176a1759860e5b908e5196a9acb83ff9f3a3df"
+    "file": "ci_vs_geographic_distance_nature/a_boxplot_statistics.csv",
+    "sha256": "078e1e0ff121e21ac8e91e893edc308848f0dd05d8a69ade68e185a7c798e307"
   },
   {
     "file": "ci_vs_geographic_distance_nature/ci_vs_geographic_distance_nature.pdf",
@@ -81,15 +89,15 @@
   },
   {
     "file": "ci_vs_geographic_distance_nature/ci_vs_geographic_distance_nature.xlsx",
-    "sha256": "b55691707b71d22b11f7d2803e0891d665a36ba84d82cda062c5d569fb910de5"
+    "sha256": "d6655d6a8f0cba9ea698ba5639964ecd55578cd7ae1e3e1151942f162719e12c"
   },
   {
-    "file": "ci_vs_geographic_distance_nature/检验结果.csv",
-    "sha256": "5afc90b55627afabe38497f28897a3a6b9220411cb51e803f0e6c8bebaef38a2"
+    "file": "ci_vs_geographic_distance_nature/test_results.csv",
+    "sha256": "b96f2161c0a38f275b9b84d916aee022c4b7b522b922b5bf36a1ab3a6107e2f1"
   },
   {
-    "file": "ci_vs_geographic_distance_nature/说明.csv",
-    "sha256": "0ade866dd98049322691c324da0f9c93a847208435249a9903d432a9f3a23ff3"
+    "file": "combined_cultural_direct_morphology_k1000/Notes.csv",
+    "sha256": "15195a95691a0e377b466c7816cd4f39b811d0410c728ccecab8f9fd25b53f31"
   },
   {
     "file": "combined_cultural_direct_morphology_k1000/a.csv",
@@ -100,16 +108,16 @@
     "sha256": "3f06b9ecdb813413fb52e8e476e423911910577ed4e233ababf0c3b5ddec9e94"
   },
   {
-    "file": "combined_cultural_direct_morphology_k1000/b_箱线统计.csv",
-    "sha256": "971d1914af72fb2698d0ae6b08fad16b7a149d87a648749c85c4521e49760825"
+    "file": "combined_cultural_direct_morphology_k1000/b_boxplot_statistics.csv",
+    "sha256": "46a26e42c77143c2dceb43dbfc6e280d45225a0bb5ebd06fa227322d71043021"
   },
   {
     "file": "combined_cultural_direct_morphology_k1000/c.csv",
     "sha256": "fe5c508d6922669e78b614f1e114bebcf02ebdb265a4cb3a2ff34ce7e6bea4bb"
   },
   {
-    "file": "combined_cultural_direct_morphology_k1000/c_箱线统计.csv",
-    "sha256": "6c9b2b5d5b580efd25c734ff3bc68df5bd74526aaef08c85a801891d0ceeffc8"
+    "file": "combined_cultural_direct_morphology_k1000/c_boxplot_statistics.csv",
+    "sha256": "b7368a7471e919d07c3ff712a41b41541c5a09636084505101980b10a832f889"
   },
   {
     "file": "combined_cultural_direct_morphology_k1000/combined_cultural_direct_morphology_k1000.pdf",
@@ -121,11 +129,11 @@
   },
   {
     "file": "combined_cultural_direct_morphology_k1000/combined_cultural_direct_morphology_k1000.xlsx",
-    "sha256": "1f3adc9554afa363d09231050c6792b67a785892b0600e462643a2aea81ca73f"
+    "sha256": "a8826fbab37759e2efa19f9e72f88e17653b0395c7e95ba9cba94beda7943a87"
   },
   {
-    "file": "combined_cultural_direct_morphology_k1000/说明.csv",
-    "sha256": "baa046afbf1ca33dcd91f1acedfa51495e9d65aec3aa58acb6e40338513c4972"
+    "file": "combined_external_validation_k1000/Notes.csv",
+    "sha256": "3ea1cc0a56a04daf60c3ddab35fb080fadb6c19aa1f9022dd6d5a26a99b60eae"
   },
   {
     "file": "combined_external_validation_k1000/a.csv",
@@ -141,39 +149,39 @@
   },
   {
     "file": "combined_external_validation_k1000/combined_external_validation_k1000.xlsx",
-    "sha256": "e84019d53208f297ee119c67df1112c5e6e4448f0872c1d54966b9e5256fe473"
+    "sha256": "7bc1db38752b2ecc3e369bc253e73059b2f7cd903e6b4e89838bc6b9f75be293"
   },
   {
     "file": "combined_external_validation_k1000/d.csv",
     "sha256": "fe5c508d6922669e78b614f1e114bebcf02ebdb265a4cb3a2ff34ce7e6bea4bb"
   },
   {
-    "file": "combined_external_validation_k1000/说明.csv",
-    "sha256": "8b3980b57ee2f239a55bc3c8b61a2923f8b9aed697f4ced15c5ea6704ab20eb7"
+    "file": "combined_validation_k1000/Notes.csv",
+    "sha256": "dfb7c9e9ffac559290d7d61c0babc0f6fd13e29c03b54b72dd37ba109ee054d9"
   },
   {
     "file": "combined_validation_k1000/a.csv",
     "sha256": "3f06b9ecdb813413fb52e8e476e423911910577ed4e233ababf0c3b5ddec9e94"
   },
   {
-    "file": "combined_validation_k1000/a_检验结果.csv",
-    "sha256": "e25a26a66874a0a71985a801450f9597b78ca8fc2012811c0120f91831a7a721"
+    "file": "combined_validation_k1000/a_boxplot_statistics.csv",
+    "sha256": "46a26e42c77143c2dceb43dbfc6e280d45225a0bb5ebd06fa227322d71043021"
   },
   {
-    "file": "combined_validation_k1000/a_箱线统计.csv",
-    "sha256": "971d1914af72fb2698d0ae6b08fad16b7a149d87a648749c85c4521e49760825"
+    "file": "combined_validation_k1000/a_test_results.csv",
+    "sha256": "5265c6a64110f47917848a35076cfe8c8944f1fa1d661ce011ccf99ca90add6a"
   },
   {
     "file": "combined_validation_k1000/b.csv",
     "sha256": "fe5c508d6922669e78b614f1e114bebcf02ebdb265a4cb3a2ff34ce7e6bea4bb"
   },
   {
-    "file": "combined_validation_k1000/b_检验结果.csv",
-    "sha256": "0c86809590d46a698e22d50a4062f2b8658881d8d9f3253c7f92b1a2add30ef0"
+    "file": "combined_validation_k1000/b_boxplot_statistics.csv",
+    "sha256": "b7368a7471e919d07c3ff712a41b41541c5a09636084505101980b10a832f889"
   },
   {
-    "file": "combined_validation_k1000/b_箱线统计.csv",
-    "sha256": "6c9b2b5d5b580efd25c734ff3bc68df5bd74526aaef08c85a801891d0ceeffc8"
+    "file": "combined_validation_k1000/b_test_results.csv",
+    "sha256": "f9cf7054b5fc897f23ac2ce5652e8cd11667aad80818ff0c028cb7b302bbf90b"
   },
   {
     "file": "combined_validation_k1000/combined_validation_k1000.pdf",
@@ -185,35 +193,39 @@
   },
   {
     "file": "combined_validation_k1000/combined_validation_k1000.xlsx",
-    "sha256": "a949a3653850467d2933c4104fd00d650eb5ee35f06c03131e73ef25d2cb840c"
+    "sha256": "2de558d269fff9fe23078043e2f95676089fbd377ee8da813da96f391ac6c02f"
   },
   {
-    "file": "combined_validation_k1000/说明.csv",
-    "sha256": "2920ad7394dd09fcc076b6d1aaa678d0d87409de97e688bfe06cb83133c2cfe4"
+    "file": "cultural_test_results.csv",
+    "sha256": "80e40daebdf33d195bb3879e50cc04ce81ee376410fede32306af1ab01a6a7a2"
+  },
+  {
+    "file": "direct_tie_vs_ci/Notes.csv",
+    "sha256": "53d1bf79f674c1e0d8bd2173f3ec8b0831faeeb0ab80b10dc0cf3003a9a3dce1"
   },
   {
     "file": "direct_tie_vs_ci/a.csv",
     "sha256": "aba96e55d99ceaed9f40b2adf815933fc3a9826c1d2ae9da2a487fc66415842b"
   },
   {
-    "file": "direct_tie_vs_ci/a_箱线统计.csv",
-    "sha256": "a8f061a883f33201c9fb0474dd670adbbfcb8fec389e791bc75ad536d7b25490"
+    "file": "direct_tie_vs_ci/a_boxplot_statistics.csv",
+    "sha256": "cb1c021012e6c4666ba0bdb6d444a67879d431b598401fe9cf21ee9e2978b097"
   },
   {
     "file": "direct_tie_vs_ci/b.csv",
     "sha256": "de258ad374270557ec727e7024edde9f51983f1135b11bf6e8ed7646ebe78de3"
   },
   {
-    "file": "direct_tie_vs_ci/b_箱线统计.csv",
-    "sha256": "8f129cd60a66892d174c767a5719a2d40a6b4a1ab2ef5bd176821bd7396b1a47"
+    "file": "direct_tie_vs_ci/b_boxplot_statistics.csv",
+    "sha256": "0dd6640eb848c36a24cdfcdad4aa54624e2b227e335cec64849d8e64eed2c811"
   },
   {
     "file": "direct_tie_vs_ci/c.csv",
     "sha256": "3f06b9ecdb813413fb52e8e476e423911910577ed4e233ababf0c3b5ddec9e94"
   },
   {
-    "file": "direct_tie_vs_ci/c_箱线统计.csv",
-    "sha256": "971d1914af72fb2698d0ae6b08fad16b7a149d87a648749c85c4521e49760825"
+    "file": "direct_tie_vs_ci/c_boxplot_statistics.csv",
+    "sha256": "46a26e42c77143c2dceb43dbfc6e280d45225a0bb5ebd06fa227322d71043021"
   },
   {
     "file": "direct_tie_vs_ci/direct_tie_vs_ci.pdf",
@@ -225,31 +237,31 @@
   },
   {
     "file": "direct_tie_vs_ci/direct_tie_vs_ci.xlsx",
-    "sha256": "d5b8ae046346020e832e36a23d1b748e98ceace480535413dfd13c5d083e35df"
+    "sha256": "7a810bcc5008cf8dc7e32e7304a488efeaffa9f55405dcbc2c1fefe9db0eca55"
   },
   {
-    "file": "direct_tie_vs_ci/检验结果.csv",
-    "sha256": "feba2705fb292194379fa1be1ef37e3934ad79b0449359ae995fbcdb5157f6bc"
+    "file": "direct_tie_vs_ci/test_results.csv",
+    "sha256": "57384d947c47b544ae7d878a4d75ecfcaf0a34872388d1657185dba72bfc5e83"
   },
   {
-    "file": "direct_tie_vs_ci/说明.csv",
-    "sha256": "16755e9f485a266cd077518353836b9112698ddd0470b151bca31cbc8e915159"
+    "file": "dyadic_dependence_diagnostics_k1000/Notes.csv",
+    "sha256": "171c4f6be0797bc46896718c97c565103f7e5b1d2d7f71e0feb08f74c02c7e22"
   },
   {
     "file": "dyadic_dependence_diagnostics_k1000/a.csv",
     "sha256": "0d688fd0ea6f3945fc24cb31e490a5d237daa91903b05a750a5cebeed2416a8a"
   },
   {
-    "file": "dyadic_dependence_diagnostics_k1000/a_箱线统计.csv",
-    "sha256": "74d231b83b913ba5a2641189ef176a1759860e5b908e5196a9acb83ff9f3a3df"
+    "file": "dyadic_dependence_diagnostics_k1000/a_boxplot_statistics.csv",
+    "sha256": "078e1e0ff121e21ac8e91e893edc308848f0dd05d8a69ade68e185a7c798e307"
   },
   {
     "file": "dyadic_dependence_diagnostics_k1000/b.csv",
     "sha256": "0d688fd0ea6f3945fc24cb31e490a5d237daa91903b05a750a5cebeed2416a8a"
   },
   {
-    "file": "dyadic_dependence_diagnostics_k1000/b_箱线统计.csv",
-    "sha256": "2a619fc74e91ba5a371b3c341fa24ac687f492f2b06af44c343aaff0fcb7b6c8"
+    "file": "dyadic_dependence_diagnostics_k1000/b_boxplot_statistics.csv",
+    "sha256": "502033f50eb9148959098808120bd27b587b74fb9f3b00d247b7bdc08aa117c9"
   },
   {
     "file": "dyadic_dependence_diagnostics_k1000/c.csv",
@@ -258,6 +270,10 @@
   {
     "file": "dyadic_dependence_diagnostics_k1000/d.csv",
     "sha256": "273cdd3c92b618f5e5142965f90328350f87ec31db0154bc627ee196d1d1b906"
+  },
+  {
+    "file": "dyadic_dependence_diagnostics_k1000/diagnostic_statistics.csv",
+    "sha256": "86bbe6d24d9f9e9c139eb5e3fda9733f0a43ce6f8f490b226c70acc2c517ceb8"
   },
   {
     "file": "dyadic_dependence_diagnostics_k1000/dyadic_dependence_diagnostics_k1000.pdf",
@@ -269,23 +285,23 @@
   },
   {
     "file": "dyadic_dependence_diagnostics_k1000/dyadic_dependence_diagnostics_k1000.xlsx",
-    "sha256": "8afcd4564c036f810258079197afca95a5f3466d8f6fd4328ca476c2a37ae6a1"
+    "sha256": "a924baca3c9d0a808cbba2035e3d8100937d1636435f7a9d1ae7491a2f634af3"
   },
   {
-    "file": "dyadic_dependence_diagnostics_k1000/诊断统计.csv",
-    "sha256": "95be8c6d7438a9d91ce699ba6eabecb96be89d0f15bdb9aca887fce9f9805cf0"
+    "file": "english_translation_validation.json",
+    "sha256": "373ffbea1d369db5b49bd47c556114be32ef324274fea73dc086be615d0e11df"
   },
   {
-    "file": "dyadic_dependence_diagnostics_k1000/说明.csv",
-    "sha256": "db91ab816e4f118762a8e92ab462621e0c8d48850cec49476c113042b02c76a6"
+    "file": "five_interaction_types_vs_ci/Notes.csv",
+    "sha256": "4b58075424a9e8cd21b4abe4398df9a42ae16afc0f8c96c1b16becb7e2b1d747"
   },
   {
     "file": "five_interaction_types_vs_ci/a.csv",
     "sha256": "582b0a7be334df8ca8da40729667efdaabfadc6336078e59d9f2a06a920f1578"
   },
   {
-    "file": "five_interaction_types_vs_ci/a_箱线统计.csv",
-    "sha256": "d136a52b8205df8f07bccc1130e202f668ef2298da0384e87450417397b41695"
+    "file": "five_interaction_types_vs_ci/a_boxplot_statistics.csv",
+    "sha256": "b341814d3417100c24349b932b56c9ed0aeb6ae05637d03f88719036dc14bdd9"
   },
   {
     "file": "five_interaction_types_vs_ci/five_interaction_types_vs_ci.pdf",
@@ -297,19 +313,23 @@
   },
   {
     "file": "five_interaction_types_vs_ci/five_interaction_types_vs_ci.xlsx",
-    "sha256": "547ebc176150027d8d9009eb8c012d0911ac7a6e8ef2364ca3e2111c556389a4"
+    "sha256": "b1d90f3fb2c8c3fb3a3eb982b9abcae599825b2b73dab83278226bc5120c1fc9"
   },
   {
-    "file": "five_interaction_types_vs_ci/原分组统计.csv",
-    "sha256": "cab1b01f5075b6785a27c61eee0c53c2e28213f09805014d8767287dfab7c880"
+    "file": "five_interaction_types_vs_ci/original_group_statistics.csv",
+    "sha256": "98ee8d45483f0b9ab9aaa5b017ae32681ea292f7d153b365abea47053bc3c695"
   },
   {
-    "file": "five_interaction_types_vs_ci/说明.csv",
-    "sha256": "f5d1f7b79dc8dbf8a7e91f705f78a17aec067b2eca666b3480d4a5df71e9768f"
+    "file": "global_ci_activation_map/Notes.csv",
+    "sha256": "91a57e4fd9ef84c0ef0d04b6db6640f8b39c7cad4b0ecaa343521699a57cd219"
   },
   {
     "file": "global_ci_activation_map/a.csv",
     "sha256": "2d30eec0993314924eaa67db21d49fd4903e57a3cd4b0c70dc3c229073d28bab"
+  },
+  {
+    "file": "global_ci_activation_map/city_means_by_K.csv",
+    "sha256": "3d8dcc52d0e0b88c80c7e6009db6f9f1de6b584fb8ef5fcbfb3682997e1d2056"
   },
   {
     "file": "global_ci_activation_map/global_ci_activation_map.pdf",
@@ -321,15 +341,7 @@
   },
   {
     "file": "global_ci_activation_map/global_ci_activation_map.xlsx",
-    "sha256": "d49e455ffe94f2fd719b1582e1f4a086c134ce29bb5860957a410bae94ef8f10"
-  },
-  {
-    "file": "global_ci_activation_map/各K城市均值.csv",
-    "sha256": "d567792d35f0962ebf89b8ec284966676002569ee9b33f2fe6d73d3840c95fb9"
-  },
-  {
-    "file": "global_ci_activation_map/说明.csv",
-    "sha256": "3436ffe189ae5c5ec65e070dc588bc220114b001a8a8639836323aa5f3b96eed"
+    "sha256": "febd6c1cf07f4abf32d1b47f52e62b8576d3a6d9de01ce6121fb41063fe3f592"
   },
   {
     "file": "historical_city_mapping.csv",
@@ -341,11 +353,15 @@
   },
   {
     "file": "input_workbooks/historical_city_connection_layers_138x138.xlsx",
-    "sha256": "26a8b12787646e5a7dbfe0597e711f5bc23ea77171ee1ab3ac1b414104fbffba"
+    "sha256": "a75f7c4708b1b53dafe261ddbad7cf6d52cad43b16c3abb84c8982eb724c9745"
   },
   {
     "file": "input_workbooks/historical_five_type_derived.xlsx",
     "sha256": "6d2da7385dac66358eca2aa88b42c7ff4170c1abafc758e12d4119f3a54fa4e2"
+  },
+  {
+    "file": "morphology_similarity_vs_ci/Notes.csv",
+    "sha256": "33acd08b662b5db1063d63919f03d87fa50c514e71331532eb5b817a5168cf0f"
   },
   {
     "file": "morphology_similarity_vs_ci/a.csv",
@@ -360,6 +376,10 @@
     "sha256": "fe5c508d6922669e78b614f1e114bebcf02ebdb265a4cb3a2ff34ce7e6bea4bb"
   },
   {
+    "file": "morphology_similarity_vs_ci/group_statistics.csv",
+    "sha256": "9a422f4510070cce4eece2e7d006ab71e12529260758a61fb09e5180386dedd9"
+  },
+  {
     "file": "morphology_similarity_vs_ci/morphology_similarity_vs_ci.pdf",
     "sha256": "2234d82f6834df5501a28e3af109ed4fcf75c3b1a8e6dc5f98ea3011b22465a6"
   },
@@ -369,23 +389,15 @@
   },
   {
     "file": "morphology_similarity_vs_ci/morphology_similarity_vs_ci.xlsx",
-    "sha256": "51a9e1abc61030918b52e015d63e323a0bdbf964d4f465e0a952289b52c91fda"
+    "sha256": "f78dc5d68b2dcfad83d26edd77a2e3839e27fb687c5dcb0a16a08b24a2794281"
   },
   {
-    "file": "morphology_similarity_vs_ci/分组统计.csv",
-    "sha256": "1df8166b67196db11a5e3d4a1dbced9e2f8cd5f585b2d9b4bdbd6902d8cde0a3"
-  },
-  {
-    "file": "morphology_similarity_vs_ci/检验结果.csv",
-    "sha256": "5743d4377b7833bf9aa957fb4b2e3dcbb590b93ba77111d03a7813a351d33047"
-  },
-  {
-    "file": "morphology_similarity_vs_ci/说明.csv",
-    "sha256": "d5f6ba096d05ea321855f2ad36ee2d8c75782708d0cd01a8033c92cf7dcb8aec"
+    "file": "morphology_similarity_vs_ci/test_results.csv",
+    "sha256": "d4f054e81586ef60be76672d9027095030e99d8f8b7088bf476e02a734a6906a"
   },
   {
     "file": "organize_complete_figures.py",
-    "sha256": "75185cc56330682abf6aec8fcd9fc8ca66fdf3f90b2f36218fe576337de7994c"
+    "sha256": "f822881bf71d9ebcbf3e14ff1f446b53aef3d1a8f4182c22c9216324cb084459"
   },
   {
     "file": "plotting_code/cultural_validation/plot_additional_nature_style.py",
@@ -426,10 +438,6 @@
   {
     "file": "plotting_code/dyadic_dependence_validation/run_geography_same_country_regression.py",
     "sha256": "70e594e4d50754b047b4d863d980ae46268710ab508e12e4170841f74e44a7aa"
-  },
-  {
-    "file": "plotting_code/feature/calculate_hi.py",
-    "sha256": "fc58a03b1f598612848724fc05395972a4ec4110db4f71b45bf3559f097e65cc"
   },
   {
     "file": "plotting_code/five_type_interaction_validation/build_five_type_layers.py",
@@ -476,28 +484,32 @@
     "sha256": "3f794c4be2c8012b02649c8b9302d05654307e3aead85e69280f7261007e928f"
   },
   {
+    "file": "shared_regime_vs_ci/Notes.csv",
+    "sha256": "0e794a6b7ab3c8bad3676bf22c332d1831b4792e2a663c817434d73fcac89680"
+  },
+  {
     "file": "shared_regime_vs_ci/a.csv",
     "sha256": "aba96e55d99ceaed9f40b2adf815933fc3a9826c1d2ae9da2a487fc66415842b"
   },
   {
-    "file": "shared_regime_vs_ci/a_箱线统计.csv",
-    "sha256": "01f60195413b9a03567c73f496c44b62ec0b408b2a9defa794c07400f2904633"
+    "file": "shared_regime_vs_ci/a_boxplot_statistics.csv",
+    "sha256": "1ad624a3227ba48af349f7ab7882b33b8400e5af249f642f7b7b95ff2b8d715e"
   },
   {
     "file": "shared_regime_vs_ci/b.csv",
     "sha256": "de258ad374270557ec727e7024edde9f51983f1135b11bf6e8ed7646ebe78de3"
   },
   {
-    "file": "shared_regime_vs_ci/b_箱线统计.csv",
-    "sha256": "685bbaa008bd243312954633d8e93907767f12801b61221ca99527fb3357deb8"
+    "file": "shared_regime_vs_ci/b_boxplot_statistics.csv",
+    "sha256": "46b2b5daf5a93b4a00c09a6741666670f2323d25d4b11a0229b57b4aea82a761"
   },
   {
     "file": "shared_regime_vs_ci/c.csv",
     "sha256": "3f06b9ecdb813413fb52e8e476e423911910577ed4e233ababf0c3b5ddec9e94"
   },
   {
-    "file": "shared_regime_vs_ci/c_箱线统计.csv",
-    "sha256": "8f7e51bff3dc520b58df50f5e3e5545310f04f37764ba76d9e3e7bd73cb2f644"
+    "file": "shared_regime_vs_ci/c_boxplot_statistics.csv",
+    "sha256": "6d6337022b2b079c2f0e0bf1a792079a69777b973f096f028ae02dae190c87f7"
   },
   {
     "file": "shared_regime_vs_ci/shared_regime_vs_ci.pdf",
@@ -509,15 +521,11 @@
   },
   {
     "file": "shared_regime_vs_ci/shared_regime_vs_ci.xlsx",
-    "sha256": "f6ea4865c2eb292394b21f583ffa303316ef239f437dedeb80b9249b7832dae3"
+    "sha256": "cd598f6d6a13f36a5e43837f7a225626712085fd6cf1e97fcce12a8615ad7d05"
   },
   {
-    "file": "shared_regime_vs_ci/检验结果.csv",
-    "sha256": "b030abe5428c25b5a820a84072f91c32a8d5470a861a046470f8cf7c3e4669c8"
-  },
-  {
-    "file": "shared_regime_vs_ci/说明.csv",
-    "sha256": "421ed87270b65ef4a13a0b6bb3b8c802a4f577bfc92103d85b22e463d87d4ae7"
+    "file": "shared_regime_vs_ci/test_results.csv",
+    "sha256": "a515449f1a48c789a20cfd67da9b662ccf885b7fa2c1a23e73fd844c42685532"
   },
   {
     "file": "source_tables/cultural_validation/analysis_dataset_all_pairs.csv",
@@ -612,15 +620,7 @@
     "sha256": "4b21e7083e453185f6c5c335fa3cca06cf8a978e7c08194449a7f22d0fe5cc18"
   },
   {
-    "file": "文化检验结果.csv",
-    "sha256": "69013270e533db297c8f6ba20e222f16522964fe56937ae6f14265835e8d6e32"
-  },
-  {
-    "file": "检查结果.json",
-    "sha256": "2f370bea6e496cd2f9fa85e89109e1549240967902a8860c917af58f3059cb96"
-  },
-  {
-    "file": "说明.txt",
-    "sha256": "876ad74171d1a6244594400a751f21a5ccef4b12e248d011d686a427a9edb099"
+    "file": "validation_results.json",
+    "sha256": "091e12dbdfa8c95281a789e09e1f693c10a45e1c624f2e44e540504ac75f4fad"
   }
 ]

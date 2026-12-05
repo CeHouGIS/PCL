@@ -1,7 +1,0 @@
-﻿项目,说明
-原图,morphology_similarity_vs_ci
-内容,形态相似性与 CI（三个 K）
-状态,绘图明细完整
-来源脚本,code/morphology_concordance_validation/plot_morphology_concordance.py
-说明,a=K200，b=K500，c=K1000；primary_similarity_quintile 为原始五分位组，ci_symmetric 为纵轴。保留全部 MoCo 相似度字段，未重新分组。箱须为5/95百分位规则。
-数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。

@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,direct_tie_vs_ci
+Content,Direct historical ties versus CI
+Status,Complete plotting data
+Source script,code/direct_tie_layer_validation/plot_direct_tie.py
+Notes,a=K200, b=K500, c=K1000. direct_tie is the original binary group label; ci_symmetric is the y variable. City-pair counts and both group means match the saved results.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

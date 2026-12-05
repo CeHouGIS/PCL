@@ -1,0 +1,9 @@
+Complete source-data package for historical figures
+
+Fig1.xlsx was used only as a formatting reference; none of its data are included. The package contains complete panel data for 11 saved figures and one additional script-defined four-panel figure. Each figure has an Excel workbook with a/b/c/d panel sheets, CSV files and statistics. PNG/PDF files are copies of the original Git-tracked figures, not newly rendered figures.
+
+The historical workbook is in input_workbooks. Its Chinese definition text has been translated into English; numerical values, city names and group labels are unchanged. Five interaction layers were generated on a copy using the original rules. There are 1848 direct-tie pairs, 1880 shared-regime pairs, and 1814/13/23/1809/43 pairs in the five interaction categories. The diagnostic historical-country grouping has 182 same-country pairs. Counts, means and quartiles were checked against saved results. Historical country labels differ from ISO labels; the diagnostic figure follows the original historical labels.
+
+Boxplots use the original 5th/95th percentile whisker rule. source_tables contains saved result tables; plotting_code contains original plotting code. Regression panels c/d provide saved bar values and test results, not newly refitted models. The K1000 two-sided country-label cultural permutation test was recomputed with the original function, seed 20260803 and 9999 permutations. See cultural_test_results.csv; test definitions differ between figure versions.
+
+To rebuild, install openpyxl, numpy, pandas and scipy, set PCL_ROOT to the project path and PCL_OUTPUT to a new output directory, and run organize_complete_figures.py. The published package preferentially uses its bundled source_tables and plotting_code.

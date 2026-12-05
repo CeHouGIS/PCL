@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,dyadic_dependence_diagnostics_k1000
+Content,Dyadic dependence diagnostics
+Status,Complete plotting data
+Source script,code/dyadic_dependence_validation/plot_dyadic_dependence_validation.py
+Notes,a=geographic distance; b=same-country versus cross-country pairs using country names from the historical workbook (182 same-country pairs); c=city fixed-effect R-squared; d=historical-tie coefficients after adjustment for controls. Panels a/b contain observations; c/d contain plotted bar values and saved test results. same_country_iso is an auxiliary audit field only.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.

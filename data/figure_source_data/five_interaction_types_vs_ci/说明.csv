@@ -1,7 +1,0 @@
-﻿项目,说明
-原图,five_interaction_types_vs_ci
-内容,五类历史互动与 CI
-状态,绘图明细完整
-来源脚本,code/five_type_interaction_validation/plot_five_type_ci.py
-说明,K1000；按照原build_five_type_layers.py从源证据重建；一对城市可出现在多个类别。保留证据、城市对和CI；五组样本数、均值、中位数、四分位数全部与旧结果匹配。
-数据来源,GitHub 已恢复结果表；非 Fig1.xlsx 数据；未重新拟合模型；K1000文化置换检验按原函数重算。

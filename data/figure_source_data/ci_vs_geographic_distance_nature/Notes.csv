@@ -1,0 +1,7 @@
+﻿Item,Notes
+Figure,ci_vs_geographic_distance_nature
+Content,Geographic distance groups versus CI (K1000)
+Status,Complete plotting data
+Source script,code/geographic_baseline_validation/plot_geographic_baseline.py
+Notes,Great-circle distances are calculated from city coordinates using the original Earth radius of 6371.0088 km and divided into seven groups. These are not the CEPII country distances used in the cultural analysis. Whiskers are the outermost observations within the 5th/95th percentile bounds.
+Data source,Restored GitHub result tables; no data from Fig1.xlsx. Models were not refitted. The K1000 cultural permutation test was recomputed using the original function.
